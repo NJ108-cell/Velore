@@ -4,7 +4,14 @@
 
 **Project dashboard:** [Repository](https://github.com/NJ108-cell/Velore) · [Issues](https://github.com/NJ108-cell/Velore/issues) · [Commits](https://github.com/NJ108-cell/Velore/commits/master) · [Releases](https://github.com/NJ108-cell/Velore/releases)
 
-[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
+<table><tr><td><strong>VELORE / MULTI-MODE TRAINING ROUTE</strong><br>Learn transport operation through structured lessons and region-aware rules.</td></tr><tr><td><code>LAND</code> &nbsp; | &nbsp; <code>AIR</code> &nbsp; | &nbsp; <code>WATER</code> &nbsp; | &nbsp; <code>UNDERWATER</code></td></tr></table>
+
+<details><summary>Open the learner route map</summary>
+
+[Project scope](#project-scope) · [Vehicle categories](#supported-vehicle-categories) · [Features](#core-features)
+
+</details>
+
 
 ## Overview
 
@@ -39,7 +46,7 @@ Use the project-specific commands and workflows documented below.
 
 ## Detailed documentation
 
-## 🚘 Overview
+##  Overview
 
 **3D Global Driving Learning Application** is a responsive and modular simulation-based learning platform built to train users under **continent-specific transport rules** across multiple operational environments. The platform is designed as a **3D-first learning system**, enabling immersive interaction, structured route guidance, and scenario-based training experiences for global users.
 
@@ -47,7 +54,7 @@ The application supports **7 global regions** and **4 major vehicle environments
 
 ---
 
-## 🌐 Project Scope
+##  Project Scope
 
 This platform is designed to:
 
@@ -60,7 +67,7 @@ This platform is designed to:
 
 ---
 
-## 🧭 Application Preview
+##  Application Preview
 
 > Replace the placeholders below with your real project screenshots or rendered 3D interface captures.
 
@@ -73,7 +80,7 @@ This platform is designed to:
 
 ---
 
-## ✈️ Supported Vehicle Categories
+## ✈ Supported Vehicle Categories
 
 | Category | Description |
 |---------|-------------|
@@ -88,18 +95,18 @@ Each category is modeled with its own **operational logic**, **training rules**,
 
 ## ✨ Core Features
 
-- 🌍 Continent-specific traffic rule structure
-- 🧩 Modular learning system
-- 🛣️ Route-based guidance
-- 🕹️ 3D simulation-driven interface
-- 📱 Responsive UI design
-- 🏗️ Scalable architecture
-- 🧠 Rule validation support
-- 🚀 Future-ready technical design
+-  Continent-specific traffic rule structure
+-  Modular learning system
+-  Route-based guidance
+-  3D simulation-driven interface
+-  Responsive UI design
+-  Scalable architecture
+-  Rule validation support
+-  Future-ready technical design
 
 ---
 
-## 🛠 Tech Direction
+##  Tech Direction
 
 | Layer | Technology / Concept |
 |------|-----------------------|
@@ -117,7 +124,7 @@ Each category is modeled with its own **operational logic**, **training rules**,
 
 ---
 
-## 🏗️ 3D Architecture Design
+##  3D Architecture Design
 
 ```mermaid
 flowchart TB
@@ -134,7 +141,7 @@ flowchart TB
 
 ---
 
-## 🧩 System Layers
+##  System Layers
 
 The system is divided into several structured layers:
 
@@ -149,7 +156,7 @@ This architecture makes the platform extensible and suitable for future enterpri
 
 ---
 
-## ⚙️ Installation
+## ⚙ Installation
 
 ### 1. Clone the repository
 
@@ -171,7 +178,7 @@ Open `index.html` in your browser.
 
 ---
 
-## 🧠 Engineering Value
+##  Engineering Value
 
 This project demonstrates:
 
@@ -185,7 +192,7 @@ It is especially useful as a concept for **global training platforms**, **simula
 
 ---
 
-## 🚀 Future Roadmap
+##  Future Roadmap
 
 - User authentication system
 - Real-time 3D simulation engine
@@ -198,7 +205,7 @@ It is especially useful as a concept for **global training platforms**, **simula
 
 ---
 
-## 🤝 Contribution Guidelines
+##  Contribution Guidelines
 
 To contribute:
 
@@ -216,7 +223,7 @@ git push origin feature/add-3d-simulation-scene
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 Developed as a scalable simulation-focused learning concept to strengthen skills in **frontend architecture**, **multi-environment system design**, and **3D interactive application structuring**.
 
