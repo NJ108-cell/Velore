@@ -1,22 +1,43 @@
-<div align="center">
+# Velore Driving Education
 
-# 🌍 3D Global Driving Learning Application
+[![Stars](https://img.shields.io/github/stars/NJ108-cell/Velore?style=flat-square)](https://github.com/NJ108-cell/Velore/stargazers) [![Last commit](https://img.shields.io/github/last-commit/NJ108-cell/Velore?style=flat-square&branch=master)](https://github.com/NJ108-cell/Velore/commits/master) [![Primary language](https://img.shields.io/github/languages/top/NJ108-cell/Velore?style=flat-square)](https://github.com/NJ108-cell/Velore)
 
-### A scalable, simulation-based 3D driving education platform designed to train users across 7 continents with region-specific traffic regulations and multi-environment vehicle learning.
+**Project dashboard:** [Repository](https://github.com/NJ108-cell/Velore) · [Issues](https://github.com/NJ108-cell/Velore/issues) · [Commits](https://github.com/NJ108-cell/Velore/commits/master) · [Releases](https://github.com/NJ108-cell/Velore/releases)
 
-![HTML5](https://img.shields.io/badge/HTML5-Structure-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-Responsive%20UI-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Interaction-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
-![3D](https://img.shields.io/badge/Experience-3D%20Simulation-7c3aed?style=for-the-badge)
-![Scalable](https://img.shields.io/badge/Architecture-Scalable-16a34a?style=for-the-badge)
+[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
 
-<br/>
+## Overview
 
-<img src="https://skillicons.dev/icons?i=html,css,js,threejs,git,github,vscode" alt="Tech Stack Icons" />
+Velore describes a simulation-based driving education experience for multiple vehicle categories and regions.  
+The project scope includes region-aware traffic rules, guided lessons, and route learning.  
+Its README presents an application and architecture concept with local frontend instructions.  
 
-</div>
+## Features
 
----
+- Explore driving lessons across vehicle categories.
+- Present region-specific traffic guidance and route learning.
+- Review the documented 3D simulation and system architecture direction.
+
+## Technology stack
+
+- **Languages / implementation:** CSS, HTML, JavaScript, TypeScript.
+- **Frameworks and services:** Refer to the detailed project documentation; no additional dependencies are asserted here.
+
+## Getting started
+
+Follow the local run instructions in the detailed documentation below.
+
+## Usage
+
+Use the project-specific commands and workflows documented below.
+
+## Contributing
+
+1. Open an issue describing the proposed change or problem.
+2. Submit focused changes with a clear description and verification notes.
+3. Keep configuration and credentials out of commits.
+
+## Detailed documentation
 
 ## 🚘 Overview
 
